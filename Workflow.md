@@ -19,13 +19,13 @@
 
 In Capture One Pro 9:
 
-1. Select the correct Capture Session :
+1. **Select the correct Capture Session** :
     1. Library Tab 
         1. Make sure the very top session/catalog drop down list reports "Session : IMLS-NITRATES"
         1. Make sure there are no filters applied to the sort of images
         1. If there is a triangle with and exclamation point to the right of your session folders then make sure the Capture, Selects, Output, and Trash folders exist in their expected locations.
 
-1. Setup image capture settings:
+1. **Setup image capture settings**:
     1. Capture Tab
         1. NEXT CAPTURE NAMING
             1. Format: (Name) + (6 Digit Number)
@@ -75,4 +75,51 @@ In Capture One Pro 9:
                 1. Highlight Tone: OFF
                 1. Aspect Ratio: 3:2
                 1. Exposure Simulation: Enable
+
+1. **START IMAGE PRODUCTION**
+
+    1. Ensure that the file naming sequence matches the envelope, sleeve, or box sequence that the negatives were contained in. 
+        1. To Reset or update the capture sequence number, click the    button to the right of the ‘Format’ text entry field and selecting ‘Set Sequence Number’
+
+
+
+    1. If you change object sizes mid-collection
+        1. Adjust the height of the camera using the System 2000 mechanical lift controls
+        1. The appropriate height is also marked on the wall adjacent to the copy stand pole for each object for quick reference
+        1. Open Live view:
+            1. Open Live View using the   Live View button found in the ‘Camera’ section in the ‘Capture Tab’.
+            1. This will open the Live View window.
+                1. Position the negative in the image frame centered and with a small border around the object. 
+                1. DO NOT crop into the actual negative. EXCEPT for 35 mm. See APPENDIX E about the correct way to crop each negative size.
+                1. Focus the image by using the Fit Slider.
+                1. Use the Focus Stepping tool to fine tune the focus.
+            1. Change or update  the camera exposure settings according to APPENDIX A  under the Camera tab in the CAMERA section
+    1. Finish digitizing the current collection.
+    1. If moving to a new collection
+        1. Update the Capture Location folder under the Capture Tab in the NEXT CAPTURE LOCATION section:
+            1. Destination: ‘XXXX-XXXX_CollectionsName’  ….this should be a subfolder of the master ‘Capture’ folder for that session. Create it if it does not exist. The name should be the current collection being digitized plus that collections accession number found on the negative sleeve. 
+            1. This name should match the name of the final collection folder given by RnR on the CH-Extensis Server
+        1. For each object size, apply the appropriate presets if wanted. This will also be done during the output sections of this workflow.
+
+        1. REPEAT this section as long as needed until photography is complete.
+    
+1. **RECORD UNUSED, NEW, and EXISTING ICHI INFO FOR RNR**
+    1. Print a copy of document:  “PhotoLab-IMLS Naming Discrepancies Procedures”
+    1. Follows its instructions and guidelines.
+    1. Fill out the relevant information.
+    1. When complete make a copy using the copy machine. 
+    1. Give the copy to RnR along with the collection objects when they are returned to RnR.
+    1. Retain the original for future Reference.
+
+
+
+
+
+
+
+
+
+
+
+PRODUCTION IS COMPLETE
 
