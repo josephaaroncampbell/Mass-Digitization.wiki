@@ -47,32 +47,32 @@ In Capture One Pro 9:
             1. Styles: Select User Styles and pick the style that corresponds to the negative size being digitized. Ex: IMLS-CANON5DS-8x10 for 8x10 negs.
             1. Auto Alignment  ->  OFF
 
-a.ii.4 CAMERA
-a.ii.4.a The reported camera should be Canon EOS 5DS
-a.ii.4.b Camera mode should be set to 'M' or manual. This is changed by the mode dial on the physical camera body. 
-a.ii.4.c ISO : 100
-a.ii.4.d FStop: f/8
-a.ii.4.e Shutter speed : use the exposure report in Appendix A : COPY STAND SIZE TO EXPOSURE CHART
-a.ii.4.f Color Balance: Manual …see Appendix D for more info.
-a.ii.4.g File Format: RAW
-a.i.5.h Open Live View using the Live View button found in the ‘Camera’ section in the ‘Capture Tab’.
-a.i.5.i This will open the Live View window.
-a.i.5.i.i Position the negative in the image frame centered and with a small border around the object. 
-a.i.5.i.ii DO NOT crop into the actual negative. EXCEPT for 35 mm. See APPENDIX E about the correct way to crop each negative size.
-a.i.5.i.iii Focus the image by using the  Fit Slider.
-a.i.5.i.iv Use the   Focus Stepping tool to fine tune the focus. 
-a.i.5.a Subsection: Shoot
-a.i.5.a.i Image Quality: RAW
-a.i.5.a.ii Image Review: 0
-a.i.5.a.iii Flash Firing: OFF
-a.i.5.a.iv Mirror Lockup: 1 second
-a.i.5.a.v Mirror Lockup State: ON
-a.i.5.a.vi Auto Expo Bracket: 0
-a.i.5.a.vii Bracket: OFF
-a.i.5.a.viii WB Shift/Bracket/Shift/Bracket: 0
-a.i.5.a.ix Color Space: Adobe RGB
-a.i.5.a.x Picture Style: Faithful
-a.i.5.a.xi Highlight Tone: OFF
-a.i.5.a.xii Aspect Ratio: 3:2
-a.i.5.a.xiii Exposure Simulation: Enable
+        1. CAMERA
+            1. The reported camera should be Canon EOS 5DS
+            1. Camera mode should be set to 'M' or manual. This is changed by the mode dial on the physical camera body. 
+            1. ISO : 100
+            1. FStop: f/8
+            1. Shutter speed : use the exposure report in Appendix A : COPY STAND SIZE TO EXPOSURE CHART
+            1. Color Balance: Manual …see Appendix D for more info.
+            1. File Format: RAW
+            1. Open Live View using the Live View button found in the ‘Camera’ section in the ‘Capture Tab’.
+                1. This will open the Live View window.
+                1. Position the negative in the image frame centered and with a small border around the object. 
+                1. DO NOT crop into the actual negative. EXCEPT for 35 mm. See APPENDIX E about the correct way to crop each negative size.
+                1. Focus the image by using the  Fit Slider.
+                1. Use the   Focus Stepping tool to fine tune the focus. 
+            1. Subsection: Shoot
+                1. Image Quality: RAW
+                1. Image Review: 0
+                1. Flash Firing: OFF
+                1. Mirror Lockup: 1 second
+                1. Mirror Lockup State: ON
+                1. Auto Expo Bracket: 0
+                1. Bracket: OFF
+                1. WB Shift/Bracket/Shift/Bracket: 0
+                1. Color Space: Adobe RGB
+                1. Picture Style: Faithful
+                1. Highlight Tone: OFF
+                1. Aspect Ratio: 3:2
+                1. Exposure Simulation: Enable
 
