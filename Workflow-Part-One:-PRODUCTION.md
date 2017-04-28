@@ -107,15 +107,7 @@ In Capture One Pro 9:
     1. Give the copy to RnR along with the collection objects when they are returned to RnR.
     1. Retain the original for future Reference.
 
-
-
-
-
-
-
-
-
-
-
 # PRODUCTION IS COMPLETE
+
+
 
