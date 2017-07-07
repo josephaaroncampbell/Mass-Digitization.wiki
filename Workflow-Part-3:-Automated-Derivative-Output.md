@@ -56,7 +56,8 @@ Using Adobe Photoshop  +  Adobe Bridge  +  ImageMagick/Windows Batch Script
                1. IMLS-NITRATES parent folder
                1. ArchiveMasters sub-folder
 
-    1. Select a single sub-folder inside the ‘ArchiveMasters’ folder Ex: select “1971-0375_WashingtonDock”
+    1. Select a single sub-folder inside the ‘ArchiveMasters’ folder 
+        1. Ex: select “1971-0375_WashingtonDock”
     1. Drag and Drop the sub-folder icon onto the ‘AutoGammaLevels-Nitrates’ batch file 
     1. This will start the batch file and a Windows Command Prompt window will appear
 	
