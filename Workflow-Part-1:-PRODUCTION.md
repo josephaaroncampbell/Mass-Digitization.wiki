@@ -1,4 +1,3 @@
-# **PART 1: PRODUCTION**
 
 ### SETUP PHYSICAL WORKSPACE
   1. Dust work area and remove any physical obstructions. Ensure there is nothing to impede movement between archival 
