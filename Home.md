@@ -15,7 +15,7 @@ From Rights and Reproductions the negatives then travel the Archivist who works 
 [X] Create Tone Adjustment Functions     
 [X] Create Windows Batch File            
 [X] Create Powershell Support Files      
-[X] Run Tests and Refine Functions 
+[X] Run Tests and Refine Functions        
 [ In Progress ] Create Wiki and Workflow Documentation       
 [X] Create User Interface                          
 [ In Progress ] Convert Batch to C++                           
