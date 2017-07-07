@@ -1,6 +1,6 @@
 # PART 2: OUTPUT
 
-**FINALIZE IMAGE EDITS**
+### FINALIZE IMAGE EDITS
 1. Correct the orientation of each negative using the ROTATION & FLIP section under the Composition Tab
 1. Correct Filenames and remove duplicates
 1. Update the image settings to match the object size and exposure
