@@ -1,7 +1,7 @@
 Using Adobe Photoshop  +  Adobe Bridge  +  ImageMagick/Windows Batch Script
 
 ### SET UP LOCAL MACHINE
-   1. Ensure there is enough physical disk space/memory to hold TRIPLE the amount of images you have.
+1. Ensure there is enough physical disk space/memory to hold TRIPLE the amount of images you have.
 
     1. Create this folder directory:
         1. Parent Folder  ( ex: IMLS-NITRATES)
@@ -112,7 +112,7 @@ Using Adobe Photoshop  +  Adobe Bridge  +  ImageMagick/Windows Batch Script
             1. Once the images are saved, recreate the images you tagged as unacceptable via the One Star Rating from their Archive Master manually. Save them back into their respective location.	
 
 ### CREATE ARCHIVE MASTER DERIVATIVE
- 
+
     1. Open Adobe Photoshop CC    
     1. Make the Photoshop window as small as possible by Click and Dragging the bottom right corner towards the top left. 
     1. This will speed up the automation, as Photoshop will not have to draw the image to the screen.
@@ -137,7 +137,7 @@ Using Adobe Photoshop  +  Adobe Bridge  +  ImageMagick/Windows Batch Script
             1. Override Action “Save As” Commands: OFF
             1. Press  [OK] to start the Automation of the reference target
 
-**If you need to create the Action ‘addTarget2016’ then see Appendix F
+
 
  
 	 
