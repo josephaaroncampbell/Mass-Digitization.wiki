@@ -1,4 +1,4 @@
-Adobe Photoshop  +  Adobe Bridge  +  ImageMagick Script
+Using Adobe Photoshop  +  Adobe Bridge  +  ImageMagick/Windows Batch Script
 
 ### SET UP LOCAL MACHINE
 ⦁	On your local computer
