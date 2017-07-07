@@ -39,7 +39,7 @@ Using Adobe Photoshop  +  Adobe Bridge  +  ImageMagick/Windows Batch Script
     |     : (Child) Complete
     |     :     . 1971-0375_WashingtonDock  (empty folder)
     |     :     . 1979-0050_BairdWarner     (empty folder)
-    |     : AutoGammaLevels.bat
+    |     : AutoGammaLevels-NITRATES.bat
     |     : createFoldersFromList.bat
     |     : getMax.ps1   
     |     : getMin.ps1
@@ -47,6 +47,19 @@ Using Adobe Photoshop  +  Adobe Bridge  +  ImageMagick/Windows Batch Script
 	 
 ### CREATE PRODUCTION MASTER DERIVATIVES
 
+   1. Navigate to the ‘IMLS-NITRATES’ Parent folder using ‘Windows Explorer’
+   1. Ensure that the ‘ArchiveMasters’ folder contains all the collections folders and respective images produced for the current batch. 
+   1. Open the ‘ArchiveMasters’ folder in a separate window by
+       1. Select the ArvhiveMasters Folder
+           1. Right Click -> ‘Open in New Window’
+           1. You should now have two open Explorer windows.
+               1. IMLS-NITRATES parent folder
+               1. ArchiveMasters sub-folder
 
+    1. Select a single sub-folder inside the ‘ArchiveMasters’ folder. Ex: select “1971-0375_WashingtonDock”
+    1. Drag and Drop the sub-folder icon onto the ‘AutoGammaLevels-Nitrates’ batch file 
+    1 .This will start the batch file and a Windows Command Prompt window will appear
+	
+ 
 
  
