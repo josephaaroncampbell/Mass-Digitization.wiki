@@ -113,7 +113,7 @@ Using Adobe Photoshop  +  Adobe Bridge  +  ImageMagick/Windows Batch Script
 
 ### CREATE ARCHIVE MASTER DERIVATIVE
 
-    1. Open Adobe Photoshop CC    
+1. Open Adobe Photoshop CC    
     1. Make the Photoshop window as small as possible by Click and Dragging the bottom right corner towards the top left. 
     1. This will speed up the automation, as Photoshop will not have to draw the image to the screen.
 
