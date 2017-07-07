@@ -111,8 +111,5 @@ Using Adobe Photoshop  +  Adobe Bridge  +  ImageMagick/Windows Batch Script
             1. Repeat this entire process for every collections folder within the ‘Complete’ folder. 
             1. Once the images are saved, recreate the images you tagged as unacceptable via the One Star Rating from their Archive Master manually. Save them back into their respective location.	
 
-
-	
- 
-
+### CREATE ARCHIVE MASTER DERIVATIVE
  
