@@ -84,6 +84,32 @@ Using Adobe Photoshop  +  Adobe Bridge  +  ImageMagick/Windows Batch Script
         1. Complete this process for the remaining images opened in Adobe Camera Raw.
         1. When all images have been cropped and fine-tuned Right Click one of the thumbnails and click ‘Select All’
         1. Then in the bottom Left of the Adobe Camera Raw interface, click [Save Images]
+            1. This will bring up the ‘Save Options’ dialogue 
+                1. Destination: 
+                    1. Select ”Save in New Location” from the drop down list
+                    1. Click  [Select Folder…]
+                    1. Navigate to the ‘ProductionMasters’ folder
+                    1. Select the correct collections folder for this set of images being edited inside the ‘ProductionMasters’ folder. It should have the same name as the Archive Masters folder.
+                1. File Naming
+                    1. Document Name  
+                        1. Plus the suffix  ‘_pm’
+                        1. Example: i094321_pm.tif
+                1. Format
+                    1. TIFF
+                    1. MetaData : ALL
+                    1. Compression: NONE
+                1. Color Space
+                    1. EPSON Gray – Gamma 2.2
+                    1. Depth : 8bit
+                    1. Intent: Perceptual
+                1. Image Sizing
+                    1. Default Size
+                    1. Resolution: 600 ppi
+                1. Output Sharpening -> OFF
+            1. Double check your settings.
+            1. Click  [Save]  in the top right corner
+            1. Repeat this entire process for every collections folder within the ‘Complete’ folder. 
+            1. Once the images are saved, recreate the images you tagged as unacceptable via the One Star Rating from their Archive Master manually. Save them back into their respective location.	
 
 
 	
