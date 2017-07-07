@@ -24,26 +24,26 @@ Using Adobe Photoshop  +  Adobe Bridge  +  ImageMagick/Windows Batch Script
 
     1. **YOU MUST DO THIS** : Recreate the folder structure of your nitrate collections inside of the ‘Complete’  and ‘ProductionMasters’ subfolder on your local machine. 
     1. This can be done by utilizing a batch file called ‘createFolderFromList.bat’.
-    1. Double click the file and it will automatically create a mirror of the “ArchiveMasters” subfolders in the Complete and ProductionMasters child folders.
-    1. It will only copy the folder heirarchy, not the image files. 
+        1. Double click the file and it will automatically create a mirror of the “ArchiveMasters” sub-folders in the Complete and ProductionMasters child folders.
+        1. It will only copy the folder hierarchy, not the image files. 
 
-  1. Now your local machine should have a folder structure like this:
+  1. Now your local machine should have a Parent and Child folder structure like this:
 
-    | IMLS-NITRATES (parent)
-    |     | ArchiveMasters (child)    
-    |     |     | 1971-0375_WashingtonDock  (contains source images)
-    |     |     | 1979-0050_BairdWarner     (contains source Images)
-    |     | ProductionMasters (child)
-    |     |     | 1971-0375_WashingtonDock  (empty folder)
-    |     |     | 1979-0050_BairdWarner     (empty folder)
-    |     | Complete (child)
-    |     |     | 1971-0375_WashingtonDock  (empty folder)
-    |     |     | 1979-0050_BairdWarner     (empty folder)
-    |     | AutoGammaLevels.bat
-    |     | createFoldersFromList.bat
-    |     | getMax.ps1   
-    |     | getMin.ps1
-    |     | getpeak.ps1
+    | (Parent) IMLS-NITRATES
+    |     : (Child) ArchiveMasters    
+    |     :     . 1971-0375_WashingtonDock  (contains source images)
+    |     :     . 1979-0050_BairdWarner     (contains source Images)
+    |     : (Child) ProductionMasters
+    |     :     . 1971-0375_WashingtonDock  (empty folder)
+    |     :     . 1979-0050_BairdWarner     (empty folder)
+    |     : (Child) Complete
+    |     :     . 1971-0375_WashingtonDock  (empty folder)
+    |     :     . 1979-0050_BairdWarner     (empty folder)
+    |     : AutoGammaLevels.bat
+    |     : createFoldersFromList.bat
+    |     : getMax.ps1   
+    |     : getMin.ps1
+    |     : getpeak.ps1
 	 
 Example:
 
