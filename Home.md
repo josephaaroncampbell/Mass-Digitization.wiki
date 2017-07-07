@@ -16,9 +16,9 @@ From Rights and Reproductions the negatives then travel the Archivist who works 
 [X] Create Windows Batch File            
 [X] Create Powershell Support Files      
 [X] Run Tests and Refine Functions        
-[~] Create Wiki and Workflow Documentation       
+[ _IN PROGRESS _] Create Wiki and Workflow Documentation       
 [X] Create User Interface                          
-[~] Convert Batch to C++                           
+[ _IN PROGRESS _ ] Convert Batch to C++                           
 [ ] Convert PowerShell to C++                   
 [ ] Integrate User Interface with C++      
 [ ] Run Tests and Refine Functions   
