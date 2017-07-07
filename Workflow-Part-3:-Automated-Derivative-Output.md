@@ -45,6 +45,8 @@ Using Adobe Photoshop  +  Adobe Bridge  +  ImageMagick/Windows Batch Script
     |     : getMin.ps1
     |     : getpeak.ps1
 	 
-Example:
+### CREATE PRODUCTION MASTER DERIVATIVES
+
+
 
  
