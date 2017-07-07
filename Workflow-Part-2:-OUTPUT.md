@@ -1,3 +1,4 @@
+Using Capture One Pro 9.
 
 ### FINALIZE IMAGE EDITS
 1. Correct the orientation of each negative using the ROTATION & FLIP section under the Composition Tab
