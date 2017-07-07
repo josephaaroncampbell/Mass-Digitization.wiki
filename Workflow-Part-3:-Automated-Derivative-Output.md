@@ -60,6 +60,32 @@ Using Adobe Photoshop  +  Adobe Bridge  +  ImageMagick/Windows Batch Script
         1. Ex: select “1971-0375_WashingtonDock”
     1. Drag and Drop the sub-folder icon onto the ‘AutoGammaLevels-Nitrates’ batch file 
     1. This will start the batch file and a Windows Command Prompt window will appear
+    1. The automated gamma and level correction will take some time. Once it is finished you should have a mirror of the ‘ArchiveMasters’ folder inside the ‘Complete’ folder that contains all the edited image files in their respective folders. 
+    1. Spot Check that some of the collections folders in the ‘Complete’ folder contain the appropriate images before moving on. 
+    1. With the images processed it is time to apply a CROP. 
+    1. Open Adobe Bridge CC  
+        1. Navigate to the folder ‘Complete’ held within your parent folder for this batch
+        1. You should see the collection folders listed or in thumbnails as shown
+        1. Open the first folder in the list by double clicking on its icon
+        1. Select all the images by pressing ‘CTRL + A’ on the keyboard
+        1. Hover your mouse over an image and ‘Right-Click’ - >” Open in Camera Raw..”
+        1. This will open the Adobe Camera Raw interface
+        1. Near the middle of the Tool Icon bar at the top middle of the interface, Select the Crop Tool    
+            1. The goal is to crop into the negative, just inside the exposed emulsion, removing the empty background and negative substrate data. 
+            1. Just click and drag the mouse from one corner to the opposite to create a crop mask. For example, click and drag the crop tool from the top left corner to the bottom right corner.
+            1. Any pixel that will be deleted by the crop will be overlaid with a gray mask 
+        1. Make any fine tune adjustments to the image tone or contrast using the Basic tab  to the right of the image preview under the histogram.
+            1. DO NOT let the White or Black RGB values clip  on the histogram
+            1. The goal of running the autoGammaLevel script was to limit any adjustments you would have to do here. 
+        1. IF the script produced unsatisfactory results, then rate the image in the left thumbnail view with One ‘Star’
+        1. Simply select the image thumbnail on the left of the interface
+            1. Then click the far left ‘dot’ shown under the thumbnail, above the file name. 
+            1. This is the first star of five
+        1. Complete this process for the remaining images opened in Adobe Camera Raw.
+        1. When all images have been cropped and fine-tuned Right Click one of the thumbnails and click ‘Select All’
+        1. Then in the bottom Left of the Adobe Camera Raw interface, click [Save Images]
+
+
 	
  
 
