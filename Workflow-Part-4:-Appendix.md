@@ -14,7 +14,7 @@ The Canon EOS 100mm L MACRO lens has a variable exposure dependent on focal dist
 
 ### Relative PPI for Object Sizes
 
-This table represents the recommended PPI for each object size. Use these numbers respectively in the ‘OUTPUT RECIPE’ section under the   Output Tab.
+This table represents the recommended PPI for each object size. Use these numbers respectively in the ‘OUTPUT RECIPE’ section under the Output Tab in Capture One Pro 9.
 
     Size	PPI
 
