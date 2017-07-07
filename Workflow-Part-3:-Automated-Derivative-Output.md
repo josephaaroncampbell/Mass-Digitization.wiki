@@ -117,19 +117,19 @@ Using Adobe Photoshop  +  Adobe Bridge  +  ImageMagick/Windows Batch Script
     1. Make the Photoshop window as small as possible by Click and Dragging the bottom right corner towards the top left. 
     1. This will speed up the automation, as Photoshop will not have to draw the image to the screen.
 
-    1. Open Adobe Bridge CC   
-        1. Navigate to the ‘ArchiveMasters’ child folder.
-        1. In the top menu bar select View -> ‘Show Items from Subfolders’
-        1. This will pull the thumbnails of all the images held within the collections folders into the current view. Just wait for ALL images to be represented before moving on.
-        1. Once the images load, Select all the ‘.tif’ image thumbnails
-        1. Confirm the number of images selected is correct. Adobe bridge gives this information at the bottom left of its interface.
+1. Open Adobe Bridge CC   
+    1. Navigate to the ‘ArchiveMasters’ child folder.
+    1. In the top menu bar select View -> ‘Show Items from Subfolders’
+    1. This will pull the thumbnails of all the images held within the collections folders into the current view. Just wait for ALL images to be represented before moving on.
+    1. Once the images load, Select all the ‘.tif’ image thumbnails
+    1. Confirm the number of images selected is correct. Adobe bridge gives this information at the bottom left of its interface.
 
-        1. In the top menu bar select Tools ->  Photoshop ->  Batch
-        1. This will open the ‘Batch’ dialogue for Photoshop CC
-            1. Set: Chicago History Museum
-            1. Action: ‘addTarget-Crop-2016’
-            1. Source: Bridge
-            1. Override Action “Open” Commands: OFF
+    1. In the top menu bar select Tools ->  Photoshop ->  Batch
+    1. This will open the ‘Batch’ dialogue for Photoshop CC
+        1. Set: Chicago History Museum
+        1. Action: ‘addTarget-Crop-2016’
+        1. Source: Bridge
+        1. Override Action “Open” Commands: OFF
             1. Include All Subfolders: OFF
             1. Suppress File Open Options Dialogs: ON
             1. Suppress Color Profile Warnings: ON
