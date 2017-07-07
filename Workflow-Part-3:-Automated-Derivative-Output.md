@@ -1,24 +1,31 @@
 Using Adobe Photoshop  +  Adobe Bridge  +  ImageMagick/Windows Batch Script
 
 ### SET UP LOCAL MACHINE
-⦁	On your local computer
-⦁	Ensure there is enough physical disk space/memory to hold TRIPLE the amount of images you have.
-⦁	Create this folder directory:
-⦁	Parent Folder  ( ex: IMLS-NITRATES)
-⦁	Child Folder inside Parent Folder : “ArchiveMasters”
-⦁	Child Folder inside Parent Folder:  “ProductionMasters”
-⦁	Child Folder inside Parent Folder:  “Complete”
+   1. Ensure there is enough physical disk space/memory to hold TRIPLE the amount of images you have.
 
-⦁	Copy these files into the Parent Folder:  (1)  AutoGammaLevels-Nitrates.bat    (2) createFolderFromList.bat   (3) getmax.ps1     (3) getMin.ps1    (4) getpeak.ps1
-⦁	These files can be found at CH-Media/PhotoLab/Documents/Coding/batchFiles/IMLS
+    1. Create this folder directory:
+        1. Parent Folder  ( ex: IMLS-NITRATES)
+        1. Child Folder inside Parent Folder : “ArchiveMasters”
+        1. Child Folder inside Parent Folder:  “ProductionMasters”
+        1. Child Folder inside Parent Folder:  “Complete”
 
-⦁	Copy the ‘.tif’ images and their collections folders created  from ‘Part Two: Output’ to your local computer into the child folder ‘ArchiveMasters’
-⦁	Use either method:
-⦁	Use the Network Connection      -> “CH-MEDIA -> PhotoLab -> Internal Orders -> _PROJECTS -> IMLS-TEMP”
-⦁	Use the External 4TB hard drive -> “ IMLS-NITRATES -> Archive-Master -> BATCH-XX”
-⦁	KEEP the folder structure of the nitrate collections intact. Each collection of images must be in its corresponding folder named for that collection.
+    1. Copy these files into the Parent Folder:  
+        1. AutoGammaLevels-Nitrates.bat    
+        1. createFolderFromList.bat   
+        1. getmax.ps1     
+        1. getMin.ps1    
+        1. getpeak.ps1
 
-⦁	**YOU MUST DO THIS** : Recreate the folder structure of your nitrate collections inside of the ‘Complete’  and ‘ProductionMasters’ subfolder on your local machine. This can be done by utilizing a batch file called ‘createFolderFromList.bat’. Double click the file and it will create a mirror of the “ArchiveMasters”  subfolders
+    1. These files can be found at ## Insert GIT Repository Link 
+
+    1. Copy the Master ‘.tif’ images and their containing folders created  from ‘Part Two: Output’ to your local computer into the child folder ‘ArchiveMasters’. 
+
+    1. KEEP the folder structure of the nitrate collections intact. Each collection of images must be in its corresponding folder named for that collection or box.
+
+    1. **YOU MUST DO THIS** : Recreate the folder structure of your nitrate collections inside of the ‘Complete’  and ‘ProductionMasters’ subfolder on your local machine. 
+    1. This can be done by utilizing a batch file called ‘createFolderFromList.bat’.
+    1. Double click the file and it will automatically create a mirror of the “ArchiveMasters” subfolders in the Complete and ProductionMasters child folders.
+    1. It will only copy the folder heirarchy, not the image files. 
 
 ⦁	Now your local machine should have a folder structure like this:
 | IMLS-NITRATES (parent)
