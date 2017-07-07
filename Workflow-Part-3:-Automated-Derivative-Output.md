@@ -28,20 +28,20 @@ Using Adobe Photoshop  +  Adobe Bridge  +  ImageMagick/Windows Batch Script
     1. It will only copy the folder heirarchy, not the image files. 
 
   1. Now your local machine should have a folder structure like this:
+
     | IMLS-NITRATES (parent)
-    |     | ArchiveMasters (child)
+    |     | ArchiveMasters (child)    
     |     |     | 1971-0375_WashingtonDock  (contains source images)
-    |     |     | 1979-0050_BairdWarner	    (contains source Images)
+    |     |     | 1979-0050_BairdWarner     (contains source Images)
     |     | ProductionMasters (child)
     |     |     | 1971-0375_WashingtonDock  (empty folder)
-    |     |     | 1979-0050_BairdWarner	    (empty folder)
+    |     |     | 1979-0050_BairdWarner     (empty folder)
     |     | Complete (child)
     |     |     | 1971-0375_WashingtonDock  (empty folder)
-    |     |     | 1979-0050_BairdWarner	    (empty folder)
-    |     | Final (child )
+    |     |     | 1979-0050_BairdWarner     (empty folder)
     |     | AutoGammaLevels.bat
     |     | createFoldersFromList.bat
-    |     | getMax.ps1    
+    |     | getMax.ps1   
     |     | getMin.ps1
     |     | getpeak.ps1
 	 
