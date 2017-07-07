@@ -55,7 +55,7 @@
         1. Make sure ALL relevant images are selected when doing this.
         1. Example: ‘1985.0420’
 
-**OUTPUT ARCHIVAL TIFF IMAGE**
+### OUTPUT MASTER TIFF IMAGE
 
    1. Output Tab
         1. Select the Output Recipe “ TIFF 8bit Full Size ( GrayScale )”
