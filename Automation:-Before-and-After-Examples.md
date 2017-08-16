@@ -1,0 +1,1 @@
+this will hold examples of the crop script and the auto gamma levels script
