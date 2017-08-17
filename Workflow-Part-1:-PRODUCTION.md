@@ -19,7 +19,7 @@ Using Canon EOS 5Ds + Capture One Pro 9 + Windows 10 Laptop.
 
 In Capture One Pro 9:
 
-![Capture One Pro 9 - Library Tab](Mass-Digitization-Screenshots/COP-LIbrary.png)
+![Capture One Pro - Library tab](Mass-Digitization-Screenshots/COP-LIbrary.png)
 
 1. **Select the correct Capture Session** :
     1. Library Tab 
