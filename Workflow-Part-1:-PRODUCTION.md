@@ -19,6 +19,8 @@ Using Canon EOS 5Ds + Capture One Pro 9 + Windows 10 Laptop.
 
 In Capture One Pro 9:
 
+![Capture One Pro 9 - Library Tab](Mass-Digitization-Screenshots/COP-LIbrary.png)
+
 1. **Select the correct Capture Session** :
     1. Library Tab 
         1. Make sure the very top session/catalog drop down list reports "Session : IMLS-NITRATES"
