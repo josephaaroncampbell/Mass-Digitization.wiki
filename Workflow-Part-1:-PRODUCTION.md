@@ -19,9 +19,9 @@ Using Canon EOS 5Ds + Capture One Pro 9 + Windows 10 Laptop.
 
 In Capture One Pro 9:
 
-![Capture One Pro - Library tab](https://github.com/josephaaroncampbell/Mass-Digitization-Screenshots/blob/master/COP-LIbrary.png)[width = 300]
+![Capture One Pro - Library tab](https://github.com/josephaaroncampbell/Mass-Digitization-Screenshots/blob/master/COP-LIbrary.png = 300)
 
-<img src="https://github.com/josephaaroncampbell/Mass-Digitization-Screenshots/blob/master/COP-LIbrary.png" width="300">
+<img src="https://github.com/josephaaroncampbell/Mass-Digitization-Screenshots/blob/master/COP-LIbrary.png" width="500">
 
 1. **Select the correct Capture Session** :
     1. Library Tab 
