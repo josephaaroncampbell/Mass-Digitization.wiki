@@ -25,8 +25,6 @@ In Capture One Pro 9:
         1. Make sure there are no filters applied to the sort of images
         1. If there is a triangle with and exclamation point to the right of your session folders then make sure the Capture, Selects, Output, and Trash folders exist in their expected locations.
 
-https://github.com/josephaaroncampbell/Mass-Digitization-Screenshots/blob/master/COP-LIbrary.png
-
 1. **Setup image capture settings**:
     1. Capture Tab
         1. NEXT CAPTURE NAMING
