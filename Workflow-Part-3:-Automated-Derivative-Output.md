@@ -111,7 +111,7 @@ Using Adobe Photoshop  +  Adobe Bridge  +  ImageMagick/Windows Batch Script
             1. Repeat this entire process for every collections folder within the ‘Complete’ folder. 
             1. Once the images are saved, recreate the images you tagged as unacceptable via the One Star Rating from their Archive Master manually. Save them back into their respective location.	
 
-### CREATE ARCHIVE MASTER DERIVATIVE
+### FINALIZE ARCHIVE MASTER DERIVATIVE
 
 1. Open Adobe Photoshop CC    
     1. Make the Photoshop window as small as possible by Click and Dragging the bottom right corner towards the top left. 
@@ -128,6 +128,9 @@ Using Adobe Photoshop  +  Adobe Bridge  +  ImageMagick/Windows Batch Script
     1. This will open the ‘Batch’ dialogue for Photoshop CC
         1. Set: Chicago History Museum
         1. Action: ‘addTarget-Crop-2016’
+            1. This action runs two scripts
+                1. JAC-AutoCrop.jsx : crops the image leaving 1/8th inch border around negative. 
+                1. AddTarget-2016 : adds a digital reference to the image. 
         1. Source: Bridge
         1. Override Action “Open” Commands: OFF
             1. Include All Subfolders: OFF
@@ -135,7 +138,7 @@ Using Adobe Photoshop  +  Adobe Bridge  +  ImageMagick/Windows Batch Script
             1. Suppress Color Profile Warnings: ON
             1. Destination: Save and Close
             1. Override Action “Save As” Commands: OFF
-            1. Press  [OK] to start the Automation of the reference target
+            1. Press  [OK] to start the Automation 
 
 
 
