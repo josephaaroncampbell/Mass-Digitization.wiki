@@ -6,7 +6,7 @@ The program is weighted by collecting data from different key aspects of the his
 
 As you can see below, the program works pretty well. Overall it achieves completing most of the work for the photographer. 
 
-**BEFORE** \______________________________________________________________ **AFTER**
+**BEFORE** \________________________________________________________________________ **AFTER**
 
 ![](https://github.com/josephaaroncampbell/Mass-Digitization-Screenshots/blob/master/Before-After-Examples/PNG/01.png)
 ![](https://github.com/josephaaroncampbell/Mass-Digitization-Screenshots/blob/master/Before-After-Examples/PNG/02.png)
