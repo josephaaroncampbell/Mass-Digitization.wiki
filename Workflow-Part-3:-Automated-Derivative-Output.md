@@ -129,8 +129,8 @@ Using Adobe Photoshop  +  Adobe Bridge  +  ImageMagick/Windows Batch Script
         1. Set: Chicago History Museum
         1. Action: ‘addTarget-Crop-2016’
             1. This action runs two scripts
-                1. JAC-AutoCrop.jsx : crops the image leaving 1/8th inch border around negative. 
-                1. AddTarget-2016 : adds a digital reference to the image. 
+                1. **JAC-AutoCrop.jsx** : crops the image leaving 1/8th inch border around negative. 
+                1. **JAC-Add-Digital-Reference.jsx** : adds a digital reference to the image. 
         1. Source: Bridge
         1. Override Action “Open” Commands: OFF
             1. Include All Subfolders: OFF
