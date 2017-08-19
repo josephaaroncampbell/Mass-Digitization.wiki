@@ -20,4 +20,6 @@ The software used starts with camera capture and control, then image clean up, b
 
 
 
+
+
 ![Rapid Capture Equipment Setup](https://github.com/josephaaroncampbell/Mass-Digitization/blob/master/VisualDocumentation/IMLS-PhotoEquipmentSetup.jpg)
