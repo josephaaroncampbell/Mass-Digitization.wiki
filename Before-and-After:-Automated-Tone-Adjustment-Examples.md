@@ -31,6 +31,8 @@ As you can see below, the program works pretty well. Overall it achieves complet
 ![](https://github.com/josephaaroncampbell/Mass-Digitization-Screenshots/blob/master/Before-After-Examples/PNG/20.png)
 ![](https://github.com/josephaaroncampbell/Mass-Digitization-Screenshots/blob/master/Before-After-Examples/PNG/21.png)
 ![](https://github.com/josephaaroncampbell/Mass-Digitization-Screenshots/blob/master/Before-After-Examples/PNG/22.png)
+![](https://github.com/josephaaroncampbell/Mass-Digitization-Screenshots/blob/master/Before-After-Examples/PNG/23.png)
+
 
 
 
