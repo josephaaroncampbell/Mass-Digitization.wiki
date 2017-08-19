@@ -17,7 +17,7 @@ The software used starts with camera capture and control, then image clean up, b
 1. [Adobe Photoshop CC](http://www.adobe.com/products/photoshop.html) (cropping)
 1. [ImageMagick](https://www.imagemagick.org/script/index.php) (scripting)
 
-Photograph showing the Equipment Setup:
 
 
-![Rapid Capture Equipment Setup](https://github.com/josephaaroncampbell/Mass-Digitization/blob/master/IMLS-PhotoEquipmentSetup.jpg)
+
+![Rapid Capture Equipment Setup](https://github.com/josephaaroncampbell/Mass-Digitization/blob/master/VisualDocumentation/IMLS-PhotoEquipmentSetup.jpg)
