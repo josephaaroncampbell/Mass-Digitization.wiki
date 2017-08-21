@@ -5,14 +5,13 @@ The final step to creating the Archive Master image is adding a digital referenc
 The script works by loading a pre-made digital reference based on ideal L*A*B* values taken from various standard color targets. The file is loaded, re-sampled to the receiving images ppi, and then placed in an extended canvas area below the actual image content. This method ensures that the digital reference is always roughly 1 inch in relation to the digitized objects ppi as shown in the the various size of negatives below. 
 
 
-### Digital Reference
-![](https://github.com/josephaaroncampbell/Mass-Digitization-Screenshots/blob/master/DigitalReference/Digital-Reference.png)      
+### Digital Reference     
+![](https://github.com/josephaaroncampbell/Mass-Digitization-Screenshots/blob/master/DigitalReference/Digital-Reference.png)     
 
-       
-       
-        
-
- 
+<br>
+<br>
+<br>
+<br>
  
 **BEFORE** \________________________________________________________________________________________ **AFTER**
 
