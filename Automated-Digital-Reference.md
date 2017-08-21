@@ -12,8 +12,7 @@ The script works by loading a pre-made digital reference based on ideal L*A*B* v
 <br>
 <br>
 <br>
- 
-**BEFORE** \________________________________________________________________________________________ **AFTER**
+
 
 ### 35mm
 ![](https://github.com/josephaaroncampbell/Mass-Digitization-Screenshots/blob/master/DigitalReference/02.png)
