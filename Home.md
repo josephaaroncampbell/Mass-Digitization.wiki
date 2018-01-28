@@ -8,7 +8,11 @@ This repository contains the workflow documentation for the digitization of the 
 
 The code utilized a Windows Batch file to recursively analyze, edit, and output image files using ImageMagick and PowerShell to do the heavy lifting. The future goal for this project is to have a clean, user friendly program built in C++ that is portable to multiple operating systems. 
 
+Example code output:
 
+![Example 1](https://github.com/josephaaroncampbell/Mass-Digitization/blob/master/VisualDocumentation/automated-output-1.jpg)
+
+![Example 2](https://github.com/josephaaroncampbell/Mass-Digitization/blob/master/VisualDocumentation/automated-output-2.jpg)
 
 
 
