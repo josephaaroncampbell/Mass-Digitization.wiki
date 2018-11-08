@@ -76,7 +76,9 @@ In Capture One Pro 9:
                 1. Aspect Ratio: 3:2
                 1. Exposure Simulation: Enable
 
-        1. Base Characteristics
+        
+    1. Color Tab
+        1. BASE CHARACTERISTICS
             1. Curve: Linear Response
             1. ICC Profile: Canon -> 5DS -> Generic profile or pick custom profile for your specific camera/light combination
             
